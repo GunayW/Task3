@@ -1,0 +1,14 @@
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\bin\Debug\net8.0\UserClassTask.exe
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\bin\Debug\net8.0\UserClassTask.deps.json
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\bin\Debug\net8.0\UserClassTask.runtimeconfig.json
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\bin\Debug\net8.0\UserClassTask.dll
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\bin\Debug\net8.0\UserClassTask.pdb
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.dll
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\refint\UserClassTask.dll
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.pdb
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\UserClassTask.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\UserClassTask\UserClassTask\obj\Debug\net8.0\ref\UserClassTask.dll
